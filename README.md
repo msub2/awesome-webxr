@@ -189,6 +189,8 @@
 
 - [Verge3D](https://www.soft8soft.com/verge3d/) - A toolkit that allows 3D artists to export their scenes and create immersive web experiences with ease.
   - [Official Documentation](https://www.soft8soft.com/support-documentation/)
+- [voxfolio](https://github.com/that1potato/voxfolio) - An open-source template for personal sites built as explorable 3D voxel islands (Next.js + react-three-fiber), with a "View in your space" mode that places the island on a real table in passthrough AR on Meta Quest.
+  - [Live demo](https://voxfolio.vercel.app)
 - [XR Fragments](https://xrfragment.org) - A tiny specification for controlling any 3D model using URLs, based on existing metadata. Promoting hyperlinked WebXR storytelling using all 3D editors and viewers. [[repo]](https://codeberg.org/coderofsalvation/xrfragment)
  
 ## Learning Resources
