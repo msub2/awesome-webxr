@@ -140,6 +140,9 @@
 - [Godot](https://godotengine.org/) - A cross-platform, open-source engine with WebXR support as of version 3.2.4.
   - [Official Documentation](https://docs.godotengine.org/en/stable/classes/class_webxrinterface.html)
 
+- [Motion SDK](https://motionsdk.dev/) - An open-source Rust/wgpu 3D engine for the web with opt-in WebXR: VR/AR buttons, stereo rendering, controller rays and tracked hands as scene nodes.
+  - [Official Documentation](https://motionsdk.dev/docs)
+
 - [Needle](https://needle.tools/) - An engine and exporter for Blender and Unity.
   - [Official Documentation](https://engine.needle.tools/docs/)
  
