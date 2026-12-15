@@ -10,6 +10,7 @@ To qualify for this list, it must still be actively maintained and not formally 
 |[AR.js](https://github.com/AR-js-org/AR.js)|Library|WebGL|AR-focused|
 |[ATON](http://osiris.itabc.cnr.it/aton/)|Framework|three.js|--|
 |[babylon.js](https://www.babylonjs.com/)|Engine|WebGL|--|
+|[Cyango](https://cyango.com/)|Cloud Platform|--|No-code editor for 360 tours, Gaussian splats and WebXR|
 |[echo3D](https://www.echo3d.co/)|Cloud Platform|model-viewer/A-Frame/ar.js|model-viewer used for "See on floor", A-Frame+AR.js used in marker tracking, A-Frame+[jeelizFaceFilter](https://github.com/jeeliz/jeelizFaceFilter) used in face tracking|
 |[FRAME](https://framevr.io/)|Cloud Platform|babylon.js|Geared towards conferencing and galleries|
 |[Godot](https://godotengine.org/)|Engine|WebGL|[Requires additional setup to export](https://www.snopekgames.com/tutorial/2020/how-make-vr-game-webxr-godot)|
