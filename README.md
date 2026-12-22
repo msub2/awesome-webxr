@@ -160,6 +160,7 @@
 
 ### Frameworks and Libraries
 
+- [IWSDK](https://github.com/meta-quest/immersive-web-sdk) - Meta's Immersive Web SDK for building WebXR experiences.
 - [A-Frame](https://aframe.io/) - Lets you create VR experiences using declarative HTML and custom JavaScript components built on top of three.js.
   - [Official Documentation](https://aframe.io/docs/)
 
