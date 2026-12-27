@@ -172,6 +172,8 @@
 
 - [JSAR-DOM](https://github.com/m-creativelab/jsar-runtime) A TypeScript re-implementation of WHATWG DOM, CSSOM and WebXR for XR applications built on top of Babylon.js.
 
+- [Live Tracker](https://hopop.dev/?src=dir-awesome-webxr) - Flat image tracking in mobile browsers with three.js and A-Frame adapters. Proprietary, free plan.
+
 - [p5.xr](https://p5xr.org/) - An add-on for the library p5.js that allows you to create immersive p5 sketches.
 
 - [react-three-fiber](https://github.com/pmndrs/react-three-fiber) - A React renderer for three.js. Additional WebXR-specific hooks and components are available in [React XR](https://github.com/pmndrs/react-xr) as well.
