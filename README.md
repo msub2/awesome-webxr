@@ -50,6 +50,7 @@
 - [XRSH](https://xrsh.isvery.ninja) - Linux virtual machines running inside WebXR to enable live-scripting, packages and prototyping inside an in-VR shell. [[repo]](https://codeberg.org/xrsh/xrsh)
 - [Meows Freaky Fishstick Factory](https://www.nxtwebxr.com/fishstickfactory/) - A mixed reality rage game by Morten Haulik: you are a cat on a fish stick conveyor belt, swatting the weird fish sticks before your boss sees.
 - [die Hände](https://www.nxtwebxr.com/diehaende/) - A mixed reality experience by NXT/WebXR played with your bare hands: a dead hand under glass copies yours, until it wants to play you.
+- [OrbitDesk Spatial](https://ethansawyerpgh-collab.github.io/orbitdesk-pico-spatial/) - Zero-dependency WebXR and PICO WebSpatial 3D multi-agent workspace with an ergonomic 110° cylindrical panel layout, `--xr-back` depth elevation, and an open-source spatial WebView shell. [[repo]](https://github.com/ethansawyerpgh-collab/orbitdesk-pico-spatial)
 
 ## Art
 
