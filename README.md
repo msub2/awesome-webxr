@@ -70,6 +70,7 @@
 
 *Resources for creating and utilizing 3D avatars in immersive experiences.*
 
+- [Almighty](https://almighty.you/image-to-vrm) - Create rigged humanoid `.vrm` (0.x and 1.0) and `.glb` 3D avatars with blinking, lip sync, and spring bones from a single picture or description, plus free downloadable [CC0 VRM models](https://almighty.you/free-vrm-models) and browser 3D format converters.
 - [Exokit Avatars](https://github.com/exokitxr/avatars) - A web-based avatar system that can load humanoid avatars in multiple different model formats and features arm+leg IK, facial animation via visemes, and more. The original repo is no longer maintained, but there is a more up-to-date fork available [here](https://github.com/msub2/avatars).
 - [VRoid](https://vroid.com/en) - Lets you create anime-styled 3D avatars that export to the highly-compatible .vrm format.
 
