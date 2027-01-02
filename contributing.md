@@ -10,3 +10,7 @@ Please try to keep with the style of the other list entries
 
 Feel free to leave an issue if you have any questions or concerns about the list you feel might warrant some discussion (removal of certain entries, new categories, etc).
 This includes the contribution guidelines themselves.
+
+## Authoring Pull Requests
+
+I would strongly prefer that your pull request description is written by a human. This repo is just a few Markdown files: you do not need an agent to submit a pull request here for you. It's fine if you need to use one to translate your description into English.
