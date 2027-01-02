@@ -30,7 +30,6 @@
 - [Video](#video)
 - [Web3XR](#web3xr)
   - [Galleries](#galleries)
-  - [Realms](#realms)
 - [YouTube](#youtube)
 
 ## Standout Projects
